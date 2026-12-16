@@ -21,4 +21,4 @@ docker compose -f docker-compose.yml -f docker-compose.prod.yml config
 
 ## Tagging
 
-- `sha-{SHORT_SHA}` (test), `prod-{SHA}` (prod), `YYYYMMDD_{{PROJECT_NAME}}_Release`
+- `sha-{SHORT_SHA}` (test and prod), `YYYYMMDD_{{PROJECT_NAME}}_Release`

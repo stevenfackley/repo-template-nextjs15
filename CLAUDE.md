@@ -7,7 +7,7 @@
 analyze -> read docs/ -> read package.json + tsconfig.json -> plan -> work.
 
 ## Conventions
-- Image tags: `sha-{SHORT_SHA}` (test), `prod-{SHA}` (prod).
+- Image tags: `sha-{SHORT_SHA}` (test and prod; prod also pushes `latest`).
 - Release tags: `YYYYMMDD_{{PROJECT_NAME}}_Release`.
 - Components: Server by default. `"use client"` is a scalpel, not a default.
 - Tests: vitest (unit/RTL), playwright (smoke PR, integration main).
