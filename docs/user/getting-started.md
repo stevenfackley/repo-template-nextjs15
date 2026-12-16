@@ -1,7 +1,7 @@
 # Getting started with {{PROJECT_NAME}}
 
 ## Prerequisites
-Node 22+, or Docker Desktop.
+Node 22+, or Docker.
 
 ## Run (native)
 
